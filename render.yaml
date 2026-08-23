@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: telegram-bot-ai
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python telegram_bot_ai.py"
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        scope: build
+      - key: ANTHROPIC_API_KEY
+        scope: build
