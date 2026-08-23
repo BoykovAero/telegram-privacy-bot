@@ -4,7 +4,7 @@ services:
     env: python
     plan: free
     buildCommand: "pip install -r requirements.txt"
-    startCommand: "python telegram_bot_ai.py"
+    startCommand: "python telegram_bot_excel.py"
     envVars:
       - key: TELEGRAM_BOT_TOKEN
         scope: build
